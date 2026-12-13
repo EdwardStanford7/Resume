@@ -305,7 +305,7 @@
           _nolink(
             [M.S. Computer Science],
             [University of Utah],
-            [2025 - 2026 _expected_]
+            [2025–2026]
           ),
           ()
         ),
@@ -313,7 +313,7 @@
           _nolink(
             [B.S. Computer Science, Mathematics Minor],
             [University of Utah],
-            [2021 - 2025]
+            [2021–2025]
           ),
           ()
         ),
@@ -321,7 +321,7 @@
           _nolink(
             [Certificate in Data Science],
             [University of Utah],
-            [2021 - 2025]
+            [2021–2025]
           ),
           ()
         ),
@@ -329,7 +329,7 @@
           _nolink(
             [Dean's List; recipient of multiple merit-based scholarships],
             [University of Utah],
-            [2021 - 2025]
+            [2021–2025]
           ),
           ()
         ),
@@ -339,22 +339,21 @@
       (
         _item(
           _nolink(
-            [Teaching Assistant (Computer Systems, Software Practice II, Object Oriented Prog)],
+            [Teaching Assistant],
             [University of Utah],
-            [August 2023 - Present],
+            [Aug 2023 – Dec 2026],
           ),
           (
             [Supported over 375 students by managing Piazza discussions, grading
           assignments, and providing detailed feedback on student submissions.],
-            [Ran labs and held help hours to answer questions and clarify
-          concepts.],
+            [Led labs and help hours for Computer Systems, Software Practice II, and Object-Oriented Programming.],
           )
         ),
         _item(
           _nolink(
             [GREAT Summer Camp Instructor (4th-6th Grade)],
             [University of Utah],
-            [June 2024 - July 2024]
+            [Jun – Jul 2024]
           ),
           (
             [Taught robotics concepts to elementary students with hands-on
@@ -364,25 +363,60 @@
         ),
       )
     ),
-     _block([Projects],
+     _block([Featured Projects],
       (
         _item(
           _link(
-        [Goldshelf - Fullstack Ranking System],
+        [Goldshelf Ranking Platform],
         [TypeScript],
         "https://goldshelf.net",
-        [July 2024 - Present]
+        [2024–Present]
           ),
           (
-        [Developed a full-stack web application for ranking and reviewing content of any user defined type. Hosted on Cloudflare with D1/R2 database/storage.],
-        [Custom self repairing binary search insertion to maintain a sorted list of user defined content.],
+        [Built a web app where users create categories, review entries, and rank them by comparing pairs.],
+        [Used binary search to place new entries within an existing ranking. Deployed the app on Cloudflare with D1 for reviews and R2 for images.],
           )
       ),
+        _item(
+          _link(
+        [JPL Compiler],
+        [C++, Rust],
+        "https://github.com/EdwardStanford7/CS4470-Rust",
+        [Spring 2025]
+          ),
+          (
+        [Built a compiler that translates JPL source programs into executable code.],
+        [Implemented the lexer and parser, checked types and variable scope, and optimized code during compilation.],
+          )
+        ),
+         _item(
+          _link(
+            [Technical Coding Challenges],
+            [C++, Rust, Python],
+            "https://github.com/EdwardStanford7/TechnicalCoding",
+            [2020–2026],
+          ),
+          (
+            [Solved algorithm problems from Kattis and Advent of Code, including graph traversal, dynamic programming, and geometry.],
+            [Wrote solutions for three Advent of Code events using C++ in 2020, Rust in 2025, and Python in 2026.],
+          )
+        ),
+      )
+        ),
+        _block([Independent and Course Projects],
+        (
+        _item(
+          _link([Panda3D Fuzz Testing], [AFL++], "https://github.com/EdwardStanford7/Fuzz-Panda3d", [Spring 2026]),
+          (
+            [Tested how the Panda3D game engine reads 3D models by feeding its Egg file reader automatically modified inputs.],
+            [Built the Egg test harness as part of a team that reported four engine crashes to Panda3D maintainers.],
+          )
+        ),
         _item(
           _nolink(
         [Full Stack Photo Sharing App (Capstone Project) - BeThere],
         [C\#, React],
-        [August 2024 – May 2025]
+        [Fall 2024 – Spring 2025]
           ),
           (
         [Developed a backend server with a modular REST API to handle photo uploads, user management, and clustering based on geolocation data.],
@@ -390,33 +424,42 @@
           )
         ),
         _item(
-          _nolink(
-        [Full JPL Compiler],
-        [C++, Rust],
-        [January 2025 – May 2025]
-          ),
+          _link([MLIR Sign Analysis], [C++], "https://github.com/EdwardStanford7/mlir-analysis-pass", [Fall 2026]),
           (
-        [Developed a full compiler for the JPL programming language.],
-        [Implemented the full pipeline (lexing, parsing, semantic analysis, optimization, codegen) including type checking, scope management, and code optimizations.],
+            [Built a compiler analysis that predicts whether an integer can be positive, negative, or zero without running the program.],
+            [Added checks to test programs that compare those predictions with the values computed at runtime.],
           )
         ),
         _item(
-          _link(
-        [Path of Memories Gamejam],
-        [C\# with Unity],
-        "https://github.com/EdwardStanford7/Path-of-Memories",
-        [January 2023]
+          _link([Verified Game AI], [Dafny], "https://github.com/EdwardStanford7/Verified-Game-AI", [Spring 2026]),
+          (
+            [Built a pathfinder for a 2D game where characters must see their targets before pursuing them.],
+            [Used Dafny to prove that the paths characters follow stay on open cells in the game grid.],
+          )
+        ),
+        _item(
+          _link([3D Scene Renderer/Editor], [Rust], "https://github.com/tnuha/Metal-Garden", [Spring 2026]),
+          (
+            [Helped build an interactive 3D scene editor in Rust for comparing how different shading techniques render the same objects.],
+            [Added controls to switch shadow modes and adjust ambient light while viewing the scene.],
+          )
+        ),
+        _item(
+          _nolink(
+        [Snake Network Game],
+        [C\#],
+        [Fall 2022]
           ),
           (
-        [Built a 2D platformer featuring a robust dialogue system, player progression tracking, and character-driven interactions/level design.],
-        [Added diverse player abilities including wall climbing, double jumping, and dashing.],
+        [Built a networked snake game with distinct server and client implementations.],
+        [Managed multiplayer functionality with real-time synchronization.], 
           )
         ),
         _item(
           _nolink(
         [Circuit Simulator QT Application],
         [C++],
-        [April 2023]
+        [Spring 2023]
           ),
           (
         [Designed an educational circuit-logic game with an intuitive, interactive UI and user-customizable gates.],
@@ -424,67 +467,33 @@
           )
         ),
         _item(
-          _nolink(
-        [LMS Website],
-        [C\#],
-        [April 2023]
-          ),
-          (
-        [Developed a learning management system leveraging a MariaDB backend.],
-        [Ensured seamless front-end/back-end integration using .NET technologies, including user authentication and course management.],
-          )
-        ),
-        _item(
-          _nolink(
-        [Sprite Editor QT Application],
-        [C++],
-        [March 2023]
-          ),
-          (
-        [Created a comprehensive sprite editor with detailed UI and user interactions.],
-        [Supported multiple image formats/export options and implemented advanced drawing tools with color manipulation features.],
-          )
-        ),
-        _item(
-          _nolink(
-        [Snake Network Game],
-        [C\#],
-        [October 2022 – December 2022]
-          ),
-          (
-        [Built a networked snake game with distinct server and client implementations.],
-        [Managed multiplayer functionality with real-time synchronization.], 
-          )
-        ),
-      )
-        ),
-        _block([Miscellaneous],
-      (
-        _item(
           _link(
-        [Advent of Code 2025],
-        [Rust],
-        "https://github.com/EdwardStanford7/advent_of_code_2025",
-        [December 2025 - January 2026]
+        [Path of Memories Gamejam],
+        [C\# with Unity],
+        "https://github.com/EdwardStanford7/Path-of-Memories",
+        [Winter 2023]
           ),
           (
-        [Solved 22 challenges focusing on dynamic programming, graph algorithms, and geometric problems.],
-        [Improved Rust proficiency while implementing efficient data structures/algorithms to optimize solution performance.],
+        [Built a 2D platformer featuring a robust dialogue system, player progression tracking, and character-driven interactions/level design.],
+        [Added diverse player abilities including wall climbing, double jumping, and dashing.],
           )
         ),
         _item(
-          _nolink(
-        [Project Euler],
-        [C++, Python],
-        [August 2020 – December 2020]
-          ),
+          _nolink([Sprite Editor], [C++, Qt], [Spring 2023]),
           (
-        [Tackled 59 mathematics and computation-intensive problems.],
-        [Employed efficient algorithms for large-scale numerical challenges, strengthening mathematical reasoning and coding proficiency.],
+            [Built a desktop editor for drawing sprites and editing their colors.],
+            [Added support for multiple image formats so users could export their artwork.],
+          )
+        ),
+        _item(
+          _nolink([Learning Management System], [C\#, .NET, MariaDB], [Spring 2023]),
+          (
+            [Built a web application where users could sign in and manage courses.],
+            [Connected the course management interface to a .NET backend that stored course records in MariaDB.],
           )
         ),
       )
-        ),
+    ),
         _block([Technology],
       (
         _item(
